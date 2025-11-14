@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conecte-se ao Futuro - Incentivo a Cursos de Informática Gratuitos">
+    <title>Conecte-se ao Futuro | Cursos Gratuitos de Informática</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GA_MEASUREMENT_ID');
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#principal">Ir para o conteúdo principal</a>
+    
+    <header role="banner">
+        <div class="container">
+            <div class="header-content">
+                <img src="images/logo.png" alt="Logo Conecte-se ao Futuro" class="header-logo" loading="lazy">
+                <div class="header-text">
+                    <h1>Conecte-se ao Futuro</h1>
+                    <p class="subtitle">Sua porta de entrada para o mundo da tecnologia</p>
+                </div>
+                <button type="button" class="theme-toggle" aria-label="Alternar modo claro/escuro" id="toggleTheme" title="Alternar tema">🌙</button>
+            </div>
+            <nav aria-label="Principal" class="main-nav">
+                <ul>
+                    <li><a href="#beneficios">Benefícios</a></li>
+                    <li><a href="#cadastro">Cadastro</a></li>
+                    <li><a href="#plataformas">Plataformas</a></li>
+                    <li><a href="parcerias.html">Parcerias</a></li>
+                    <li><a href="#impacto">Impacto</a></li>
+                    <li><a href="#ods">ODS</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="principal" tabindex="-1">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container">
+                <h2 id="hero-title">Transforme seu Futuro com Educação Gratuita em Tecnologia</h2>
+                <p>Descubra cursos gratuitos de informática e capacitação profissional. Cadastre-se e receba informações sobre as melhores oportunidades de aprendizado!</p>
+            </div>
+        </section>
+        <section class="benefits" id="beneficios" aria-labelledby="benefits-title">
+            <div class="container">
+                <h3 id="benefits-title">Por que se cadastrar?</h3>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="icon">💻</div>
+                        <h4>Cursos Gratuitos</h4>
+                        <p>Acesso a centenas de cursos sem custo algum</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="icon">📚</div>
+                        <h4>Certificados</h4>
+                        <p>Certificações reconhecidas pelo mercado</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="icon">🎯</div>
+                        <h4>Carreira</h4>
+                        <p>Desenvolvimento profissional e novas oportunidades</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="icon">🌐</div>
+                        <h4>Inclusão Digital</h4>
+                        <p>Democratização do acesso ao conhecimento</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-section" id="cadastro" aria-labelledby="form-title">
+            <div class="container">
+                <div class="form-container">
+                    <h3 id="form-title">Cadastre-se Agora</h3>
+                    <p class="form-description">Preencha o formulário abaixo e tenha acesso às melhores oportunidades de cursos gratuitos</p>
+                    <form id="cadastroForm" aria-describedby="formHelp" novalidate>
+                        <p id="formHelp" class="visually-hidden">Todos os campos marcados com asterisco são obrigatórios.</p>
+                        <div class="form-group">
+                            <label for="nome">Nome Completo *</label>
+                            <input type="text" id="nome" name="nome" required placeholder="Digite seu nome completo" autocomplete="name" minlength="3">
+                            <span class="error-message" id="error-nome" aria-live="polite"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail *</label>
+                            <input type="email" id="email" name="email" required placeholder="seu@email.com" autocomplete="email" inputmode="email">
+                            <span class="error-message" id="error-email" aria-live="polite"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefone">Telefone (opcional)</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" autocomplete="tel" inputmode="tel">
+                            <span class="error-message" id="error-telefone" aria-live="polite"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="cidade">Cidade *</label>
+                            <input type="text" id="cidade" name="cidade" required placeholder="Sua cidade" autocomplete="address-level2" minlength="2">
+                            <span class="error-message" id="error-cidade" aria-live="polite"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="estado">Estado *</label>
+                            <select id="estado" name="estado" required autocomplete="address-level1">
+                                <option value="">Selecione seu estado</option>
+                                <option value="AC">Acre</option>
+                                <option value="AL">Alagoas</option>
+                                <option value="AP">Amapá</option>
+                                <option value="AM">Amazonas</option>
+                                <option value="BA">Bahia</option>
+                                <option value="CE">Ceará</option>
+                                <option value="DF">Distrito Federal</option>
+                                <option value="ES">Espírito Santo</option>
+                                <option value="GO">Goiás</option>
+                                <option value="MA">Maranhão</option>
+                                <option value="MT">Mato Grosso</option>
+                                <option value="MS">Mato Grosso do Sul</option>
+                                <option value="MG">Minas Gerais</option>
+                                <option value="PA">Pará</option>
+                                <option value="PB">Paraíba</option>
+                                <option value="PR">Paraná</option>
+                                <option value="PE">Pernambuco</option>
+                                <option value="PI">Piauí</option>
+                                <option value="RJ">Rio de Janeiro</option>
+                                <option value="RN">Rio Grande do Norte</option>
+                                <option value="RS">Rio Grande do Sul</option>
+                                <option value="RO">Rondônia</option>
+                                <option value="RR">Roraima</option>
+                                <option value="SC">Santa Catarina</option>
+                                <option value="SP">São Paulo</option>
+                                <option value="SE">Sergipe</option>
+                                <option value="TO">Tocantins</option>
+                            </select>
+                        </div>
+                        <span class="error-message" id="error-estado" aria-live="polite"></span>
+                        
+                        <div class="form-group">
+                            <label for="area">Área de Interesse *</label>
+                            <select id="area" name="area" required>
+                                <option value="">Selecione uma área</option>
+                                <option value="Programação">Programação</option>
+                                <option value="Design Gráfico">Design Gráfico</option>
+                                <option value="Redes e Infraestrutura">Redes e Infraestrutura</option>
+                                <option value="Segurança da Informação">Segurança da Informação</option>
+                                <option value="Banco de Dados">Banco de Dados</option>
+                                <option value="Office (Word, Excel, PowerPoint)">Office (Word, Excel, PowerPoint)</option>
+                                <option value="Marketing Digital">Marketing Digital</option>
+                                <option value="Inteligência Artificial">Inteligência Artificial</option>
+                                <option value="Análise de Dados">Análise de Dados</option>
+                                <option value="Desenvolvimento Web">Desenvolvimento Web</option>
+                                <option value="Outros">Outros</option>
+                            </select>
+                            <span class="error-message" id="error-area" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="nivel">Nível de Conhecimento *</label>
+                            <select id="nivel" name="nivel" required>
+                                <option value="">Selecione seu nível</option>
+                                <option value="Iniciante">Iniciante - Nenhum conhecimento</option>
+                                <option value="Básico">Básico - Conhecimentos iniciais</option>
+                                <option value="Intermediário">Intermediário - Conhecimentos moderados</option>
+                                <option value="Avançado">Avançado - Conhecimentos sólidos</option>
+                            </select>
+                            <span class="error-message" id="error-nivel" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" id="termos" name="termos" required>
+                                Concordo em receber informações sobre cursos e oportunidades de capacitação *
+                            </label>
+                            <span class="error-message" id="error-termos" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" id="newsletter" name="newsletter" checked>
+                                📧 Quero receber a newsletter semanal com novos cursos e oportunidades
+                            </label>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" id="whatsapp" name="whatsapp">
+                                📱 Aceito receber notificações via WhatsApp sobre oportunidades urgentes
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn-submit" id="btnSubmit" aria-live="polite">
+                            <span class="btn-text">Cadastrar</span>
+                            <span class="btn-loading" hidden>Enviando...</span>
+                        </button>
+                    </form>
+                    
+                    <div id="mensagemErro" class="mensagem-erro" aria-live="assertive" hidden></div>
+                </div>
+            </div>
+        </section>
+        <section class="courses-preview" id="plataformas" aria-labelledby="plataformas-title">
+            <div class="container">
+                <h3 id="plataformas-title">Algumas Plataformas Parceiras</h3>
+                <div class="courses-grid">
+                    <div class="course-card">
+                        <h4>Fundação Bradesco</h4>
+                        <p>Cursos gratuitos com certificado em diversas áreas da tecnologia</p>
+                        <a href="https://www.ev.org.br/" target="_blank" rel="noopener">Acessar →</a>
+                    </div>
+                    <div class="course-card">
+                        <h4>SENAI</h4>
+                        <p>Capacitação profissional e cursos técnicos gratuitos</p>
+                        <a href="https://www.mundosenai.com.br/" target="_blank" rel="noopener">Acessar →</a>
+                    </div>
+                    <div class="course-card">
+                        <h4>Coursera</h4>
+                        <p>Cursos de universidades renomadas com opção de bolsas</p>
+                        <a href="https://www.coursera.org/" target="_blank" rel="noopener">Acessar →</a>
+                    </div>
+                    <div class="course-card">
+                        <h4>Google Ateliê Digital</h4>
+                        <p>Cursos gratuitos do Google sobre marketing e tecnologia</p>
+                        <a href="https://atelie.google.com/" target="_blank" rel="noopener">Acessar →</a>
+                    </div>
+                    <div class="course-card">
+                        <h4>Microsoft Learn</h4>
+                        <p>Treinamentos gratuitos em tecnologias Microsoft</p>
+                        <a href="https://learn.microsoft.com/pt-br/" target="_blank" rel="noopener">Acessar →</a>
+                    </div>
+                    <div class="course-card">
+                        <h4>DIO - Digital Innovation One</h4>
+                        <p>Bootcamps e cursos gratuitos de programação</p>
+                        <a href="https://www.dio.me/" target="_blank" rel="noopener">Acessar →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="partnerships-cta-section" id="parcerias" aria-labelledby="parcerias-title">
+            <div class="container">
+                <div class="partnership-cta">
+                    <h3 id="parcerias-title">🤝 Portal de Parcerias Empresariais</h3>
+                    <p>Conecte sua empresa conosco! Acesse oportunidades exclusivas de parceria e veja nosso impacto detalhado.</p>
+                    <a href="parcerias.html" class="btn-partnership-page">
+                        🚀 Acessar Portal de Parcerias Completo
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="ods-section" id="ods" aria-labelledby="ods-title">
+            <div class="container">
+                <h3 id="ods-title">Objetivos de Desenvolvimento Sustentável</h3>
+                <p>Este projeto contribui para os seguintes ODS da ONU:</p>
+                <div class="ods-grid">
+                    <div class="ods-card">
+                        <div class="ods-number">4</div>
+                        <p>Educação de Qualidade</p>
+                    </div>
+                    <div class="ods-card">
+                        <div class="ods-number">8</div>
+                        <p>Trabalho Decente e Crescimento Econômico</p>
+                    </div>
+                    <div class="ods-card">
+                        <div class="ods-number">9</div>
+                        <p>Indústria, Inovação e Infraestrutura</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <p>&copy; 2025 Incentiva Cursos | Todos os direitos reservados</p>
+            <p>Plataforma de incentivo à educação tecnológica</p>
+            <p class="footer-info">Promovendo inclusão digital e educação gratuita</p>
+        </div>
+    </footer>
+
+
+    <!-- Modal de Relatórios de Impacto -->
+    <div id="impactReportModal" class="modal" style="display: none;">
+        <div class="modal-content impact-modal">
+            <span class="close" onclick="closeImpactReport()">&times;</span>
+            <h3 id="reportModalTitle">Relatório de Impacto</h3>
+            <div id="reportContent">
+                <!-- Conteúdo será preenchido via JavaScript -->
+            </div>
+            <div class="modal-actions">
+                <button class="btn-download" onclick="downloadReport()">📥 Baixar PDF</button>
+                <button class="btn-share" onclick="shareReport()">📤 Compartilhar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Seção de Recomendações Personalizadas -->
+    <div id="recommendationsSection" class="recommendations-float" style="display: none;">
+        <div class="recommendations-header">
+            <h4>🎯 Recomendado para Você</h4>
+            <button class="close-recommendations" onclick="closeRecommendations()">&times;</button>
+        </div>
+        <div id="recommendationsContent">
+            <!-- Conteúdo será preenchido via JavaScript -->
+        </div>
+    </div>
+
+    <!-- Botão WhatsApp Flutuante -->
+    <div class="whatsapp-float" onclick="openWhatsApp()" title="Fale conosco no WhatsApp">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.516"/>
+        </svg>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Função WhatsApp
+        function openWhatsApp() {
+            const message = 'Olá! Gostaria de saber mais sobre os cursos gratuitos do Conecte-se ao Futuro!';
+            const phone = '5511999999999'; // Substitua pelo número real
+            const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+            
+            // Analytics tracking
+            if (typeof gtag !== 'undefined') {
+                gtag('event', 'whatsapp_click', {
+                    'event_category': 'engagement',
+                    'event_label': 'WhatsApp Support'
+                });
+            }
+        }
+
+
+
+        // Sistema de Recomendações
+        function showPersonalizedRecommendations(userArea, userLevel) {
+            const recommendations = {
+                'Programação': {
+                    'Iniciante': ['Curso de Lógica de Programação', 'Python para Iniciantes', 'HTML e CSS Básico'],
+                    'Básico': ['JavaScript Intermediário', 'Desenvolvimento Web', 'Git e GitHub'],
+                    'Intermediário': ['React.js', 'Node.js', 'Banco de Dados'],
+                    'Avançado': ['Arquitetura de Software', 'DevOps', 'Machine Learning']
+                },
+                'Design Gráfico': {
+                    'Iniciante': ['Photoshop Básico', 'Fundamentos do Design', 'Teoria das Cores'],
+                    'Básico': ['Illustrator', 'InDesign', 'Design Digital'],
+                    'Intermediário': ['Branding', 'UX/UI Design', 'Motion Graphics'],
+                    'Avançado': ['Design Thinking', 'Prototipação Avançada', 'Design de Produto']
+                },
+                'Marketing Digital': {
+                    'Iniciante': ['Google Ads Básico', 'Redes Sociais', 'SEO Fundamentals'],
+                    'Básico': ['Facebook Ads', 'Email Marketing', 'Analytics'],
+                    'Intermediário': ['Funil de Vendas', 'Automação', 'Growth Hacking'],
+                    'Avançado': ['Marketing de Performance', 'Data Science', 'Marketing 4.0']
+                }
+            };
+            
+            const userRecs = recommendations[userArea]?.[userLevel] || ['Explore nossos cursos disponíveis'];
+            
+            const content = document.getElementById('recommendationsContent');
+            content.innerHTML = userRecs.map(course => 
+                `<div class="recommendation-item">
+                    <span class="rec-icon">✅</span>
+                    <span class="rec-text">${course}</span>
+                </div>`
+            ).join('');
+            
+            document.getElementById('recommendationsSection').style.display = 'block';
+            
+            // Analytics
+            if (typeof gtag !== 'undefined') {
+                gtag('event', 'recommendations_shown', {
+                    'event_category': 'personalization',
+                    'event_label': `${userArea}_${userLevel}`
+                });
+            }
+        }
+
+        function closeRecommendations() {
+            document.getElementById('recommendationsSection').style.display = 'none';
+        }
+
+        // Sistema de Relatórios de Impacto
+        function openImpactReport(type) {
+            const modal = document.getElementById('impactReportModal');
+            const title = document.getElementById('reportModalTitle');
+            const content = document.getElementById('reportContent');
+            
+            const reports = {
+                'mensal': {
+                    title: '📈 Relatório Mensal - Dezembro 2024',
+                    content: `
+                        <div class="report-section">
+                            <h4>📊 Métricas do Mês</h4>
+                            <div class="metrics-grid">
+                                <div class="metric-item">
+                                    <span class="metric-number">187</span>
+                                    <span class="metric-desc">Novos usuários</span>
+                                </div>
+                                <div class="metric-item">
+                                    <span class="metric-number">423</span>
+                                    <span class="metric-desc">Cursos iniciados</span>
+                                </div>
+                                <div class="metric-item">
+                                    <span class="metric-number">156</span>
+                                    <span class="metric-desc">Certificados emitidos</span>
+                                </div>
+                                <div class="metric-item">
+                                    <span class="metric-number">89</span>
+                                    <span class="metric-desc">Novos empregos</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="report-section">
+                            <h4>🎯 Destaques</h4>
+                            <ul class="highlights-list">
+                                <li>✅ Meta de 150 novos usuários superada em 25%</li>
+                                <li>✅ Taxa de conclusão de cursos atingiu 76%</li>
+                                <li>✅ Parceria com 5 novas empresas estabelecida</li>
+                                <li>✅ Implementação de 3 novos cursos na área de IA</li>
+                            </ul>
+                        </div>
+                    `
+                },
+                'empregabilidade': {
+                    title: '💼 Relatório de Empregabilidade',
+                    content: `
+                        <div class="report-section">
+                            <h4>📈 Taxa de Empregabilidade</h4>
+                            <div class="employment-chart">
+                                <div class="chart-bar">
+                                    <div class="bar-fill" style="width: 68%"></div>
+                                    <span class="bar-label">68% dos usuários empregados</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="report-section">
+                            <h4>💰 Impacto na Renda</h4>
+                            <div class="metrics-grid">
+                                <div class="metric-item">
+                                    <span class="metric-number">R$ 2.850</span>
+                                    <span class="metric-desc">Salário médio</span>
+                                </div>
+                                <div class="metric-item">
+                                    <span class="metric-number">45%</span>
+                                    <span class="metric-desc">Aumento médio</span>
+                                </div>
+                                <div class="metric-item">
+                                    <span class="metric-number">234</span>
+                                    <span class="metric-desc">Usuários empregados</span>
+                                </div>
+                                <div class="metric-item">
+                                    <span class="metric-number">R$ 2.8M</span>
+                                    <span class="metric-desc">Renda total gerada</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="report-section">
+                            <h4>🏢 Empresas Parceiras</h4>
+                            <div class="companies-list">
+                                <span class="company-tag">Tech Solutions</span>
+                                <span class="company-tag">Digital Marketing Pro</span>
+                                <span class="company-tag">Creative Design Studio</span>
+                                <span class="company-tag">DataCorp Analytics</span>
+                                <span class="company-tag">Future Tech</span>
+                            </div>
+                        </div>
+                    `
+                },
+                'capacitacao': {
+                    title: '🎓 Relatório de Capacitação',
+                    content: `
+                        <div class="report-section">
+                            <h4>📚 Cursos Mais Populares</h4>
+                            <div class="course-ranking">
+                                <div class="course-item">
+                                    <span class="rank">1º</span>
+                                    <span class="course-name">Programação Python</span>
+                                    <span class="course-count">456 inscritos</span>
+                                </div>
+                                <div class="course-item">
+                                    <span class="rank">2º</span>
+                                    <span class="course-name">Marketing Digital</span>
+                                    <span class="course-count">389 inscritos</span>
+                                </div>
+                                <div class="course-item">
+                                    <span class="rank">3º</span>
+                                    <span class="course-name">Design Gráfico</span>
+                                    <span class="course-count">321 inscritos</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="report-section">
+                            <h4>🏆 Certificações</h4>
+                            <div class="metrics-grid">
+                                <div class="metric-item">
+                                    <span class="metric-number">890</span>
+                                    <span class="metric-desc">Certificados emitidos</span>
+                                </div>
+                                <div class="metric-item">
+                                    <span class="metric-number">74%</span>
+                                    <span class="metric-desc">Taxa de conclusão</span>
+                                </div>
+                                <div class="metric-item">
+                                    <span class="metric-number">4.8</span>
+                                    <span class="metric-desc">Avaliação média</span>
+                                </div>
+                                <div class="metric-item">
+                                    <span class="metric-number">156h</span>
+                                    <span class="metric-desc">Tempo médio estudo</span>
+                                </div>
+                            </div>
+                        </div>
+                    `
+                },
+                'ods': {
+                    title: '🌍 Relatório de Impacto ODS',
+                    content: `
+                        <div class="report-section">
+                            <h4>🎯 ODS Atendidos</h4>
+                            <div class="ods-impact">
+                                <div class="ods-item">
+                                    <span class="ods-number">1</span>
+                                    <span class="ods-title">Erradicação da Pobreza</span>
+                                    <div class="ods-progress">
+                                        <div class="progress-bar" style="width: 78%"></div>
+                                        <span class="progress-text">78% de impacto</span>
+                                    </div>
+                                </div>
+                                <div class="ods-item">
+                                    <span class="ods-number">4</span>
+                                    <span class="ods-title">Educação de Qualidade</span>
+                                    <div class="ods-progress">
+                                        <div class="progress-bar" style="width: 92%"></div>
+                                        <span class="progress-text">92% de impacto</span>
+                                    </div>
+                                </div>
+                                <div class="ods-item">
+                                    <span class="ods-number">8</span>
+                                    <span class="ods-title">Trabalho Decente</span>
+                                    <div class="ods-progress">
+                                        <div class="progress-bar" style="width: 85%"></div>
+                                        <span class="progress-text">85% de impacto</span>
+                                    </div>
+                                </div>
+                                <div class="ods-item">
+                                    <span class="ods-number">10</span>
+                                    <span class="ods-title">Redução das Desigualdades</span>
+                                    <div class="ods-progress">
+                                        <div class="progress-bar" style="width: 71%"></div>
+                                        <span class="progress-text">71% de impacto</span>
+                                    </div>
+                                </div>
+                                <div class="ods-item">
+                                    <span class="ods-number">17</span>
+                                    <span class="ods-title">Parcerias e Meios</span>
+                                    <div class="ods-progress">
+                                        <div class="progress-bar" style="width: 89%"></div>
+                                        <span class="progress-text">89% de impacto</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    `
+                }
+            };
+            
+            const report = reports[type];
+            if (report) {
+                title.textContent = report.title;
+                content.innerHTML = report.content;
+                modal.style.display = 'flex';
+                
+                // Analytics
+                if (typeof gtag !== 'undefined') {
+                    gtag('event', 'impact_report_view', {
+                        'event_category': 'engagement',
+                        'event_label': type
+                    });
+                }
+            }
+        }
+
+        function closeImpactReport() {
+            document.getElementById('impactReportModal').style.display = 'none';
+        }
+
+        function downloadReport() {
+            // Simular download
+            alert('📥 Relatório baixado com sucesso! Verifique sua pasta de downloads.');
+            
+            // Analytics
+            if (typeof gtag !== 'undefined') {
+                gtag('event', 'report_download', {
+                    'event_category': 'conversion',
+                    'event_label': 'PDF Report'
+                });
+            }
+        }
+
+        function shareReport() {
+            // Simular compartilhamento
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Relatório de Impacto - Conecte-se ao Futuro',
+                    text: 'Confira o impacto social do nosso projeto de capacitação profissional!',
+                    url: window.location.href
+                });
+            } else {
+                // Fallback para navegadores sem Web Share API
+                navigator.clipboard.writeText(window.location.href).then(() => {
+                    alert('🔗 Link copiado para a área de transferência!');
+                });
+            }
+            
+            // Analytics
+            if (typeof gtag !== 'undefined') {
+                gtag('event', 'report_share', {
+                    'event_category': 'engagement',
+                    'event_label': 'Social Share'
+                });
+            }
+        }
+
+        // Sistema de Recomendações Personalizadas
+        function showPersonalizedRecommendations(userArea, userLevel) {
+            const recommendations = {
+                'Programação': {
+                    'Iniciante': ['Curso de Lógica de Programação', 'Python para Iniciantes', 'HTML e CSS Básico'],
+                    'Básico': ['JavaScript Intermediário', 'Desenvolvimento Web', 'Git e GitHub'],
+                    'Intermediário': ['React.js', 'Node.js', 'Banco de Dados'],
+                    'Avançado': ['Arquitetura de Software', 'DevOps', 'Machine Learning']
+                },
+                'Design Gráfico': {
+                    'Iniciante': ['Photoshop Básico', 'Fundamentos do Design', 'Teoria das Cores'],
+                    'Básico': ['Illustrator', 'InDesign', 'Design Digital'],
+                    'Intermediário': ['Branding', 'UX/UI Design', 'Motion Graphics'],
+                    'Avançado': ['Design Thinking', 'Prototipação Avançada', 'Design de Produto']
+                },
+                'Marketing Digital': {
+                    'Iniciante': ['Google Ads Básico', 'Redes Sociais', 'SEO Fundamentals'],
+                    'Básico': ['Facebook Ads', 'Email Marketing', 'Analytics'],
+                    'Intermediário': ['Funil de Vendas', 'Automação', 'Growth Hacking'],
+                    'Avançado': ['Marketing de Performance', 'Data Science', 'Marketing 4.0']
+                },
+                'Inteligência Artificial': {
+                    'Iniciante': ['IA para Iniciantes', 'Python Básico', 'Matemática para IA'],
+                    'Básico': ['Machine Learning Básico', 'Análise de Dados', 'Estatística'],
+                    'Intermediário': ['Deep Learning', 'Processamento de Linguagem Natural', 'Computer Vision'],
+                    'Avançado': ['Redes Neurais Avançadas', 'IA Generativa', 'MLOps']
+                },
+                'Análise de Dados': {
+                    'Iniciante': ['Excel Avançado', 'Introdução à Estatística', 'SQL Básico'],
+                    'Básico': ['Python para Dados', 'Power BI', 'Tableau'],
+                    'Intermediário': ['Machine Learning', 'Big Data', 'Visualização Avançada'],
+                    'Avançado': ['Data Science', 'Analytics Avançado', 'Business Intelligence']
+                },
+                'Desenvolvimento Web': {
+                    'Iniciante': ['HTML e CSS', 'JavaScript Básico', 'Responsive Design'],
+                    'Básico': ['Frontend Frameworks', 'Backend Básico', 'APIs'],
+                    'Intermediário': ['Full Stack', 'Banco de Dados', 'Deploy'],
+                    'Avançado': ['Microserviços', 'Cloud Computing', 'Performance']
+                }
+            };
+            
+            const userRecs = recommendations[userArea]?.[userLevel] || ['Explore nossos cursos disponíveis'];
+            
+            const content = document.getElementById('recommendationsContent');
+            content.innerHTML = userRecs.map(course => 
+                `<div class="recommendation-item">
+                    <span class="rec-icon">✅</span>
+                    <span class="rec-text">${course}</span>
+                </div>`
+            ).join('');
+            
+            document.getElementById('recommendationsSection').style.display = 'block';
+            
+            // Analytics
+            if (typeof gtag !== 'undefined') {
+                gtag('event', 'recommendations_shown', {
+                    'event_category': 'personalization',
+                    'event_label': `${userArea}_${userLevel}`
+                });
+            }
+        }
+
+        // Mostrar recomendações após preencher área e nível
+        function triggerRecommendations() {
+            const area = document.getElementById('area')?.value;
+            const nivel = document.getElementById('nivel')?.value;
+            
+            if (area && nivel && area !== '' && nivel !== '') {
+                setTimeout(() => {
+                    showPersonalizedRecommendations(area, nivel);
+                }, 1000);
+            }
+        }
+
+        // Listeners para recomendações
+        document.addEventListener('DOMContentLoaded', () => {
+            const areaSelect = document.getElementById('area');
+            const nivelSelect = document.getElementById('nivel');
+            
+            if (areaSelect && nivelSelect) {
+                areaSelect.addEventListener('change', triggerRecommendations);
+                nivelSelect.addEventListener('change', triggerRecommendations);
+            }
+        });
+    </script>
+</body>
+</html>

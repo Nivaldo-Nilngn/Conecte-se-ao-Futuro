@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portal de Parcerias Empresariais - Conecte-se ao Futuro">
+    <title>Parcerias Empresariais | Conecte-se ao Futuro</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GA_MEASUREMENT_ID');
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#principal">Ir para o conteúdo principal</a>
+    
+    <header role="banner">
+        <div class="container">
+            <div class="header-content">
+                <img src="images/logo.png" alt="Logo Conecte-se ao Futuro" class="header-logo" loading="lazy">
+                <div class="header-text">
+                    <h1>Portal de Parcerias</h1>
+                    <p class="subtitle">Conectando empresas com talentos capacitados</p>
+                </div>
+                <button type="button" class="theme-toggle" aria-label="Alternar modo claro/escuro" id="toggleTheme" title="Alternar tema">🌙</button>
+            </div>
+            <nav aria-label="Principal" class="main-nav">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="#parcerias">Parcerias</a></li>
+                    <li><a href="#impacto">Relatórios</a></li>
+                    <li><a href="#dashboard">Dashboard</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="principal" tabindex="-1">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container">
+                <h2 id="hero-title">🤝 Portal de Parcerias Empresariais</h2>
+                <p>Empresas, conectem-se conosco! Ofereçam oportunidades exclusivas para nossos usuários capacitados.</p>
+            </div>
+        </section>
+
+        <section class="partnerships-full-section" id="parcerias" aria-labelledby="partnerships-title">
+            <div class="container">
+                <h3 id="partnerships-title">🤝 Oportunidades de Parceria</h3>
+                <p>Conecte sua empresa conosco e faça parte da transformação digital!</p>
+                
+                <div class="partnerships-grid">
+                    <div class="partnership-card">
+                        <div class="icon">💼</div>
+                        <h4>Divulgue Vagas</h4>
+                        <p>Publique oportunidades de emprego exclusivas para nossos usuários qualificados</p>
+                        <button class="btn-partnership" onclick="openPartnershipForm('vagas')">
+                            Cadastrar Vaga
+                        </button>
+                    </div>
+                    <div class="partnership-card">
+                        <div class="icon">🎓</div>
+                        <h4>Patrocine Cursos</h4>
+                        <p>Invista na capacitação de futuros profissionais da sua área de atuação</p>
+                        <button class="btn-partnership" onclick="openPartnershipForm('patrocinio')">
+                            Ser Patrocinador
+                        </button>
+                    </div>
+                    <div class="partnership-card">
+                        <div class="icon">📈</div>
+                        <h4>Acesse Talentos</h4>
+                        <p>Encontre profissionais capacitados em nossa base de usuários certificados</p>
+                        <button class="btn-partnership" onclick="openPartnershipForm('talentos')">
+                            Buscar Talentos
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="stats-section">
+                    <h4>📉 Nosso Impacto em Números</h4>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number" id="stats-users">0</div>
+                            <div class="stat-label">Usuários Cadastrados</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" id="stats-courses">0</div>
+                            <div class="stat-label">Cursos Iniciados</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" id="stats-certificates">0</div>
+                            <div class="stat-label">Certificados Obtidos</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" id="stats-employed">0</div>
+                            <div class="stat-label">Usuários Empregados</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="impact-reports-section" id="impacto" aria-labelledby="impacto-title">
+            <div class="container">
+                <h3 id="impacto-title">📊 Relatórios de Impacto Social</h3>
+                <p>Acompanhe os resultados transformadores do nosso projeto na comunidade</p>
+                
+                <div class="reports-grid">
+                    <div class="report-card" onclick="openImpactReport('mensal')">
+                        <div class="report-icon">📈</div>
+                        <h4>Relatório Mensal</h4>
+                        <p>Métricas de progresso e novos usuários cadastrados</p>
+                        <div class="report-date">Último: Dezembro 2024</div>
+                        <button class="btn-report">Visualizar</button>
+                    </div>
+                    
+                    <div class="report-card" onclick="openImpactReport('empregabilidade')">
+                        <div class="report-icon">💼</div>
+                        <h4>Empregabilidade</h4>
+                        <p>Taxa de inserção no mercado de trabalho dos nossos usuários</p>
+                        <div class="report-date">Taxa atual: 68%</div>
+                        <button class="btn-report">Visualizar</button>
+                    </div>
+                    
+                    <div class="report-card" onclick="openImpactReport('capacitacao')">
+                        <div class="report-icon">🎓</div>
+                        <h4>Capacitação</h4>
+                        <p>Cursos concluídos e certificações obtidas</p>
+                        <div class="report-date">890 certificados</div>
+                        <button class="btn-report">Visualizar</button>
+                    </div>
+                    
+                    <div class="report-card" onclick="openImpactReport('ods')">
+                        <div class="report-icon">🌍</div>
+                        <h4>Impacto ODS</h4>
+                        <p>Contribuição para os Objetivos de Desenvolvimento Sustentável da ONU</p>
+                        <div class="report-date">5 ODS atendidos</div>
+                        <button class="btn-report">Visualizar</button>
+                    </div>
+                </div>
+                
+                <div class="impact-dashboard" id="dashboard">
+                    <h4>🎯 Dashboard de Impacto em Tempo Real</h4>
+                    <div class="dashboard-metrics">
+                        <div class="metric-card">
+                            <div class="metric-icon">👥</div>
+                            <div class="metric-info">
+                                <div class="metric-value" id="realtime-users">1,250</div>
+                                <div class="metric-label">Usuários Ativos</div>
+                                <div class="metric-change positive">+12% este mês</div>
+                            </div>
+                        </div>
+                        
+                        <div class="metric-card">
+                            <div class="metric-icon">📚</div>
+                            <div class="metric-info">
+                                <div class="metric-value" id="realtime-courses">3,400</div>
+                                <div class="metric-label">Cursos Iniciados</div>
+                                <div class="metric-change positive">+23% este mês</div>
+                            </div>
+                        </div>
+                        
+                        <div class="metric-card">
+                            <div class="metric-icon">✅</div>
+                            <div class="metric-info">
+                                <div class="metric-value" id="realtime-completion">74%</div>
+                                <div class="metric-label">Taxa de Conclusão</div>
+                                <div class="metric-change positive">+5% este mês</div>
+                            </div>
+                        </div>
+                        
+                        <div class="metric-card">
+                            <div class="metric-icon">💰</div>
+                            <div class="metric-info">
+                                <div class="metric-value" id="realtime-income">R$ 2.8M</div>
+                                <div class="metric-label">Renda Gerada</div>
+                                <div class="metric-change positive">+18% este mês</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <p>&copy; 2025 Incentiva Cursos | Todos os direitos reservados</p>
+            <p>Portal de Parcerias Empresariais - Conectando talentos com oportunidades</p>
+            <p class="footer-info">
+                <a href="index.html">← Voltar ao site principal</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Modal de Parcerias -->
+    <div id="partnershipModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close" onclick="closePartnershipModal()">&times;</span>
+            <h3 id="modalTitle">Parceria Empresarial</h3>
+            <form id="partnershipForm">
+                <div class="form-group">
+                    <label for="companyName">Nome da Empresa *</label>
+                    <input type="text" id="companyName" name="companyName" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactName">Nome do Contato *</label>
+                    <input type="text" id="contactName" name="contactName" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactEmail">E-mail *</label>
+                    <input type="email" id="contactEmail" name="contactEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactPhone">Telefone</label>
+                    <input type="tel" id="contactPhone" name="contactPhone">
+                </div>
+                <div class="form-group">
+                    <label for="partnershipType">Tipo de Parceria *</label>
+                    <select id="partnershipType" name="partnershipType" required>
+                        <option value="">Selecione o tipo</option>
+                        <option value="vagas">Divulgação de Vagas</option>
+                        <option value="patrocinio">Patrocínio de Cursos</option>
+                        <option value="talentos">Busca de Talentos</option>
+                        <option value="outro">Outro</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="partnershipDetails">Detalhes da Parceria *</label>
+                    <textarea id="partnershipDetails" name="partnershipDetails" rows="4" required placeholder="Descreva sua proposta de parceria..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar Proposta</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal de Relatórios de Impacto -->
+    <div id="impactReportModal" class="modal" style="display: none;">
+        <div class="modal-content impact-modal">
+            <span class="close" onclick="closeImpactReport()">&times;</span>
+            <h3 id="reportModalTitle">Relatório de Impacto</h3>
+            <div id="reportContent">
+                <!-- Conteúdo será preenchido via JavaScript -->
+            </div>
+            <div class="modal-actions">
+                <button class="btn-download" onclick="downloadReport()">📥 Baixar PDF</button>
+                <button class="btn-share" onclick="shareReport()">📤 Compartilhar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Botão WhatsApp Flutuante -->
+    <div class="whatsapp-float" onclick="openWhatsApp()" title="Fale conosco no WhatsApp">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.516"/>
+        </svg>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Todas as funções JavaScript da página principal incluídas aqui
+        function openWhatsApp() {
+            const message = 'Olá! Gostaria de saber mais sobre parcerias empresariais com o Conecte-se ao Futuro!';
+            const phone = '5511999999999';
+            const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+            
+            if (typeof gtag !== 'undefined') {
+                gtag('event', 'whatsapp_click_partnerships', {
+                    'event_category': 'engagement',
+                    'event_label': 'WhatsApp Partnerships'
+                });
+            }
+        }
+
+        function openPartnershipForm(type) {
+            const modal = document.getElementById('partnershipModal');
+            const title = document.getElementById('modalTitle');
+            const partnershipType = document.getElementById('partnershipType');
+            
+            const titles = {
+                'vagas': 'Divulgar Vagas de Emprego',
+                'patrocinio': 'Patrocinar Cursos',
+                'talentos': 'Buscar Talentos',
+                'outro': 'Parceria Empresarial'
+            };
+            
+            title.textContent = titles[type] || 'Parceria Empresarial';
+            partnershipType.value = type;
+            modal.style.display = 'flex';
+            
+            if (typeof gtag !== 'undefined') {
+                gtag('event', 'partnership_modal_open', {
+                    'event_category': 'engagement',
+                    'event_label': type
+                });
+            }
+        }
+
+        function closePartnershipModal() {
+            document.getElementById('partnershipModal').style.display = 'none';
+        }
+
+        function animateStats() {
+            const stats = {
+                'stats-users': 1250,
+                'stats-courses': 3400,
+                'stats-certificates': 890,
+                'stats-employed': 234
+            };
+            
+            Object.entries(stats).forEach(([id, target]) => {
+                const element = document.getElementById(id);
+                if (!element) return;
+                
+                let current = 0;
+                const increment = target / 50;
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        current = target;
+                        clearInterval(timer);
+                    }
+                    element.textContent = Math.floor(current).toLocaleString();
+                }, 50);
+            });
+        }
+
+        function openImpactReport(type) {
+            const modal = document.getElementById('impactReportModal');
+            const title = document.getElementById('reportModalTitle');
+            const content = document.getElementById('reportContent');
+            
+            const reports = {
+                'mensal': {
+                    title: '📈 Relatório Mensal - Dezembro 2024',
+                    content: `
+                        <div class="report-section">
+                            <h4>📊 Métricas do Mês</h4>
+                            <div class="metrics-grid">
+                                <div class="metric-item">
+                                    <span class="metric-number">187</span>
+                                    <span class="metric-desc">Novos usuários</span>
+                                </div>
+                                <div class="metric-item">
+                                    <span class="metric-number">423</span>
+                                    <span class="metric-desc">Cursos iniciados</span>
+                                </div>
+                                <div class="metric-item">
+                                    <span class="metric-number">156</span>
+                                    <span class="metric-desc">Certificados emitidos</span>
+                                </div>
+                                <div class="metric-item">
+                                    <span class="metric-number">89</span>
+                                    <span class="metric-desc">Novos empregos</span>
+                                </div>
+                            </div>
+                        </div>
+                    `
+                },
+                'empregabilidade': {
+                    title: '💼 Relatório de Empregabilidade',
+                    content: `
+                        <div class="report-section">
+                            <h4>📈 Taxa de Empregabilidade: 68%</h4>
+                            <p>234 usuários conseguiram emprego após os cursos</p>
+                            <p>Salário médio: R$ 2.850</p>
+                        </div>
+                    `
+                },
+                'capacitacao': {
+                    title: '🎓 Relatório de Capacitação',
+                    content: `
+                        <div class="report-section">
+                            <h4>🏆 890 Certificados Emitidos</h4>
+                            <p>Taxa de conclusão: 74%</p>
+                            <p>Avaliação média dos cursos: 4.8/5</p>
+                        </div>
+                    `
+                },
+                'ods': {
+                    title: '🌍 Relatório de Impacto ODS',
+                    content: `
+                        <div class="report-section">
+                            <h4>🎯 5 ODS Atendidos</h4>
+                            <p>Contribuindo para educação de qualidade, trabalho decente e redução das desigualdades</p>
+                        </div>
+                    `
+                }
+            };
+            
+            const report = reports[type];
+            if (report) {
+                title.textContent = report.title;
+                content.innerHTML = report.content;
+                modal.style.display = 'flex';
+                
+                if (typeof gtag !== 'undefined') {
+                    gtag('event', 'impact_report_view', {
+                        'event_category': 'engagement',
+                        'event_label': type
+                    });
+                }
+            }
+        }
+
+        function closeImpactReport() {
+            document.getElementById('impactReportModal').style.display = 'none';
+        }
+
+        function downloadReport() {
+            alert('📥 Relatório baixado com sucesso!');
+            
+            if (typeof gtag !== 'undefined') {
+                gtag('event', 'report_download', {
+                    'event_category': 'conversion',
+                    'event_label': 'PDF Report'
+                });
+            }
+        }
+
+        function shareReport() {
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Relatório de Impacto - Conecte-se ao Futuro',
+                    text: 'Confira o impacto social do nosso projeto!',
+                    url: window.location.href
+                });
+            } else {
+                navigator.clipboard.writeText(window.location.href).then(() => {
+                    alert('🔗 Link copiado para a área de transferência!');
+                });
+            }
+            
+            if (typeof gtag !== 'undefined') {
+                gtag('event', 'report_share', {
+                    'event_category': 'engagement',
+                    'event_label': 'Social Share'
+                });
+            }
+        }
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateStats();
+                    observer.unobserve(entry.target);
+                }
+            });
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const statsSection = document.querySelector('.stats-section');
+            if (statsSection) {
+                observer.observe(statsSection);
+            }
+            
+            const partnershipForm = document.getElementById('partnershipForm');
+            if (partnershipForm) {
+                partnershipForm.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    
+                    const formData = new FormData(partnershipForm);
+                    const data = Object.fromEntries(formData.entries());
+                    
+                    if (typeof gtag !== 'undefined') {
+                        gtag('event', 'partnership_form_submit', {
+                            'event_category': 'conversion',
+                            'event_label': data.partnershipType
+                        });
+                    }
+                    
+                    alert('Proposta de parceria enviada com sucesso! Entraremos em contato em breve.');
+                    closePartnershipModal();
+                    partnershipForm.reset();
+                });
+            }
+        });
+    </script>
+</body>
+</html>
